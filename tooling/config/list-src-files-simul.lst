@@ -1,0 +1,3 @@
+src/simulation/modules/alu_simul.v
+src/simulation/modules/register_simul.v
+src/simulation/top_simul.v
